@@ -178,4 +178,31 @@
 <footer><div class="wrap">Hunt Logic Drone Deer Recovery · Pattonsburg, Missouri · <a href="tel:+18163438512">(816) 343-8512</a> · <a href="https://www.facebook.com/profile.php?id=61595223358707">Facebook</a></div></footer>
 
 <div class="sticky"><a class="btn call" href="tel:+18163438512">Call</a><a class="btn text" href="sms:+18163438512?&body=Deer%20recovery%3A%20county%3D%20%20%20%2C%20time%20of%20shot%3D%20%20%20%2C%20bow%20or%20gun%3D%20%20%20%2C%20landowner%20OK%3D%20yes%2Fno">Text</a></div>
+<script>
+/* Facebook, Instagram and Messenger open links in their own browser, which can't
+   open a contact card (it shows "Page not found"). Hand the card to Safari or
+   Chrome instead, and offer the number to copy in case that hand-off is blocked. */
+(function(){
+  var ua = navigator.userAgent || "";
+  if (!/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|Line\/|; wv\)/.test(ua)) return;
+  var card = "gethuntlogic.com/recovery/Hunt-Logic-Deer-Recovery.vcf";
+  var ios = /iPhone|iPad|iPod/.test(ua);
+  document.querySelectorAll('a[href$=".vcf"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      location.href = ios ? "x-safari-https://" + card
+                          : "intent://" + card + "#Intent;scheme=https;S.browser_fallback_url=" + encodeURIComponent("https://" + card) + ";end";
+      var box = document.getElementById("iab");
+      if (box) setTimeout(function(){ box.classList.add("show"); }, 1200);
+    });
+  });
+  var btn = document.getElementById("iab-copy");
+  if (btn) btn.addEventListener("click", function(){
+    var n = "(816) 343-8512";
+    function done(){ btn.textContent = "Copied ✓"; }
+    if (navigator.clipboard) navigator.clipboard.writeText(n).then(done, function(){});
+    else { var t = document.createElement("textarea"); t.value = n; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); done(); }
+  });
+})();
+</script>
 </body></html>
