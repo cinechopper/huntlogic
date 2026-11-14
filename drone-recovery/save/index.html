@@ -82,6 +82,11 @@
     .iab.show{display:block}
     .iab b{color:var(--ink)}
     .iab button{margin-top:10px;font:800 18px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;background:#1d1610;color:var(--ink);border:2px solid var(--orange);border-radius:12px;padding:10px 18px}
+    .proof{margin:18px 20px 0;border-radius:16px;overflow:hidden;border:2px solid var(--orange);position:relative;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+    .proof img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+    .proof figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(180deg,rgba(11,9,7,0),rgba(11,9,7,.85));
+      font:italic 900 24px/1 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+    .proof figcaption span{color:var(--orange)}
   </style>
 </head>
 <body>
@@ -109,6 +114,8 @@
       <div class="iab" id="iab" role="status"><b>Didn't open?</b> Facebook's browser can't save contacts. Tap <b>•••</b> at the top, choose <b>Open in browser</b>, then tap Save contact again — or copy the number:<br><button type="button" id="iab-copy">Copy (816) 343-8512</button></div>
       <p class="how">Tap <b>Save contact</b>, then <b>Add to Contacts</b>. One tap and we're in your phone.</p>
     </div>
+
+    <figure class="proof"><img src="assets/recovered-buck.jpg" alt="Hunt Logic pilot with the thermal drone, a hunter and the buck they recovered" width="1400" height="1050"><figcaption>Found him <span>with the drone</span></figcaption></figure>
 
     <section>
       <h2>Lost your <span>deer?</span></h2>
