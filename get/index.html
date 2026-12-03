@@ -33,7 +33,8 @@ a.alt{background:transparent;color:var(--ink);border:1px solid var(--muted)}
   document.getElementById("ios").href=ios; document.getElementById("android").href=play;
   var ua=navigator.userAgent||"";
   var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
-  if(isIOS) location.replace(ios); else if(/Android/i.test(ua)) location.replace(play);
+  if(isIOS&&!/BytedanceWebview|musical_ly|TikTok|Bytedance/i.test(ua)) location.replace(ios); else if(/Android/i.test(ua)) location.replace(play);
 }catch(e){}})();
 </script>
+<script src="/inapp.js"></script>
 </body></html>
