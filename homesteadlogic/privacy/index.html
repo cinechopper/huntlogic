@@ -12,25 +12,38 @@ nav a{margin-right:16px;font-weight:600}
 </style></head><body><main>
 <div class="eyebrow">HOMESTEAD LOGIC</div>
 <h1>Privacy Policy</h1>
-<p>Effective December 24, 2026</p>
-<p>Homestead Logic is a homestead planner for iPhone. There is no account, no ads, and no tracking across other apps or websites. Your place and your records stay on your phone. The only things that leave it are requests for maps, elevation and weather about your area, place searches you type, and purchases handled by Apple, all described below.</p>
+<p>Effective December 26, 2026</p>
+<p>Homestead Logic is a homestead planner for iPhone. There is no account, no ads, and no tracking across other apps or websites. Your place and your records are kept on your phone, with a backup copy in your own iCloud. Some things have to leave the phone for the app to work: map and weather requests about your area, a spot you tap to look up a property outline, and photos of a building if you ask us to match its doors and windows. Each one is described below.</p>
 
 <h2>What stays on your phone</h2>
-<p>Your ZIP code, the outline of your land that you tap in, the house spot, the pieces you place (beds, fences, buildings, trees, paddocks and others), your crops and planting records, animal counts, egg and feed logs, pantry records, chores you tick off and your settings are stored only on your phone. We never receive them. Homestead Logic does not store a typed street address. If you export your records or share a sitter list, you choose where that file goes.</p>
-
-<h2>Finding your place</h2>
-<p>When you search for your place, what you type is sent to Apple's map search to suggest matches; the app keeps only the point you pick, not the text. If you choose "Use my location", the app asks for your location once, while the app is in use, to center the map. Your location is used on your phone and is not sent to us.</p>
-
-<h2>Services that receive a map area or coordinates</h2>
-<p>To draw the map and fetch conditions, the app asks outside services for data about an area. Those requests include the coordinates of your place, as any map app's requests do:</p>
+<p>Your ZIP code, the outline of your land, the pieces you place, your crops and planting records, your animals and what you write about them, egg, milk and feed logs, pantry records, chores and settings are stored on your phone. We never receive them. Homestead Logic does not store a typed street address. If you export your records or share a sitter list, you choose where that file goes.</p>
+<p>If iCloud is on, the app also keeps a backup copy of those records in your own iCloud account so a new phone can bring them back. Apple holds that copy under your Apple account; we cannot see it. Photos are not part of it.</p>
+<h2>Photos</h2>
+<p><strong>Photos of your animals</strong> stay on your phone. They are not sent to us or to anyone else.</p>
+<p><strong>Photos of a building</strong> are used to draw that building on your map. Its colors, and where the photo was taken, are read on your phone. To place the doors, windows and other parts, the app asks first. If you say yes, it sends the photo to our server, which has an AI service read it and send back where those parts are.</p>
 <ul>
-<li><strong>Mapbox</strong>: map tiles and satellite imagery. The Mapbox map kit also sends Mapbox anonymous usage information; you can turn this off from the ⓘ button on the map. See <a href="https://www.mapbox.com/legal/privacy">Mapbox's privacy policy</a>.</li>
-<li><strong>Apple</strong>: place search, as described above.</li>
-<li><strong>U.S. Geological Survey</strong> (elevation.nationalmap.gov and index.nationalmap.gov): ground height for the land scan, for the area around your outline.</li>
-<li><strong>National Weather Service</strong> (api.weather.gov): the forecast and active weather alerts for your point.</li>
+<li>What is sent: the photo, without its location or date, and a random number for this copy of the app that we use only to limit how many photos can be read. Once you have said yes, later building photos are sent the same way. You can turn this off in the app under Settings.</li>
+<li>Who reads it: Anthropic, or OpenAI when Anthropic is unavailable. They process the photo for us under their business terms, do not use it to train their models by default, and generally delete it within 30 days, or keep it longer where the law or their safety rules require.</li>
+<li>What we keep: nothing from the photo. Our server does not store it or the result. It keeps a count of how many photos were read, using scrambled forms of the random number and the internet address the request came from, only for that limit. Our server runs on Google Cloud, which also keeps ordinary request logs, including the internet address, for a limited time.</li>
 </ul>
-<p>These services handle requests under their own privacy policies. None of them receives your name or your records. Frost dates, crop dates and ZIP code locations are built into the app and do not need a request.</p>
-
+<p>If you say no, everything else in the app still works, including matching colors. You can keep a building's photo in the app; it is stored on your phone only.</p>
+<h2>Your location</h2>
+<p>When you search for your place, what you type is sent to Apple's map search to suggest matches; the app keeps only the point you pick. If you allow location, the app uses it to center the map, to tell which building you are photographing, and to draw a fence or garden line while you walk it. A walk keeps recording with the screen off until you stop it. These uses happen on your phone. Only the ZIP code and the lines you save are kept, and we do not receive them.</p>
+<h2>Looking up a property outline</h2>
+<p>If you tap a spot to find your property outline, that spot goes to our server, which asks a property data provider (RealEstateAPI) for the outline around it. We send back only the shape and its size, never who owns it. We do not store or log the spot. We keep the same kind of scrambled count described above, to limit how many lookups are made.</p>
+<h2>Services that receive a map area or coordinates</h2>
+<p>To draw the map and work out conditions, the app asks outside services for data about an area. Those requests include coordinates at or near your place, as any map app's requests do:</p>
+<ul>
+<li>Mapbox: map tiles, terrain and satellite imagery. The Mapbox map kit also sends Mapbox usage information; you can turn this off from the ⓘ button on the map.</li>
+<li>Regrid, through Esri's ArcGIS Online: property lines.</li>
+<li>Apple: place search, as described above.</li>
+<li>U.S. Geological Survey: ground height for the land scan.</li>
+<li>National Weather Service and NOAA: the forecast, weather alerts and snow on the ground.</li>
+<li>USDA Natural Resources Conservation Service: soil.</li>
+<li>NASA: average sunshine, for solar estimates.</li>
+<li>Public building outlines hosted on Esri's ArcGIS Online, and a public tree-height map hosted by Amazon Web Services: used to bring in buildings and trees.</li>
+</ul>
+<p>These services handle requests under their own privacy policies. We do not send them your name or your records. Frost dates, crop dates and ZIP code locations are built into the app and do not need a request.</p>
 <h2>Lessons</h2>
 <p>The app may download the current list of lessons from this website. That request carries no information about you or your place.</p>
 
@@ -47,8 +60,7 @@ nav a{margin-right:16px;font-weight:600}
 <p>Homestead Logic is not directed to children under 13, and we do not knowingly collect personal information from anyone.</p>
 
 <h2>Deleting your data</h2>
-<p>Because your data stays on your phone, deleting the app deletes it. You can also use Settings, then Delete everything, in the app. If you lose your phone without a backup, your records are lost too, so use Settings, then Prepare an export, now and then.</p>
-
+<p>Settings, then Delete everything, removes your records and photos from the app and the backup copy this phone made in iCloud. Deleting the app removes what is on the phone; the iCloud copy stays until you delete it. Because we do not receive your records, we cannot restore them for you.</p>
 <h2>Changes and contact</h2>
 <p>If this policy changes, we will update the date above and, for meaningful changes, note it in the app's release notes. Questions: <strong>Support email: to be added.</strong></p>
 <p style="margin-top:40px"><nav><a href="/homesteadlogic/privacy/">Privacy</a><a href="/homesteadlogic/terms/">Terms</a><a href="/homesteadlogic/support/">Support</a></nav></p>
