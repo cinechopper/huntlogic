@@ -11,36 +11,39 @@ h1{font-size:32px;margin:0 0 4px}h2{font-size:21px;margin:32px 0 8px}
 </style></head><body><main>
 <div class="eyebrow">CAST LOGIC</div>
 <h1>Privacy Policy</h1>
-<p>Effective December 10, 2026</p>
+<p>Effective December 28, 2026</p>
 
-<p>Cast Logic is a fishing planner for iPhone, made by the team behind Hunt Logic. It is built so your fishing stays yours: no account, no ads, no tracking across other apps or websites, and no collecting of your catches or spots. Your catch log, spots, trips and settings stay on your phone. The only things that leave it are requests for maps, weather and drive times about the area you are planning, and purchases handled by Apple — all described below.</p>
+<p>Cast Logic is a fishing planner for iPhone and Android, made by the team behind Hunt Logic. It is built so your fishing stays yours: no account, no ads, no tracking across other apps or websites, and no collecting of your catches or spots. Your catch log, spots, trips and settings stay on your phone. The only things that leave it are requests for maps, weather and drive times about the area you are planning, and purchases handled by Apple or Google Play — all described below.</p>
 
 <h2>What stays on your phone</h2>
 <p>Your catch log (species, size, lure, photos, notes and where you caught it), your chosen lakes, launch points you drop, trip plans, float plans and settings are stored only on your phone. We never receive them. If you export a GPX route or share a plan, you choose where that file goes. Spot rankings come from public depth data and fish science, never from anyone's catch locations, and your catches are never pooled with anyone else's.</p>
 
 <h2>Your location</h2>
-<p>Cast Logic uses your location, while the app is in use, to show you on the lake map and to time the drive to the ramp for Fishing Time. Your location is used on your phone and is not sent to us.</p>
+<p>Cast Logic uses your location, while the app is in use, to show you on the lake map and to time the drive to the ramp for Fishing Time. During a trip you start, it also follows your position so the trip can move on from home to the ramp, to your spot and back (on Android this runs as a visible ongoing notification; the app never asks for background location access). Your location is used on your phone and is not sent to us. The starting point of a drive-time request goes to the drive-time service listed below.</p>
 
 <h2>Services that receive a map area or coordinates</h2>
 <p>To draw maps and fetch conditions, the app asks outside services for data about an area. Those requests include the coordinates of the lake or route being planned, as any map app's requests do:</p>
 <ul>
 <li><strong>Mapbox</strong> — map tiles and satellite imagery, including tiles saved for offline use.</li>
-<li><strong>Apple</strong> — Apple Maps drive-time estimates from your starting point to the ramp.</li>
+<li><strong>Apple</strong> (iPhone) — Apple Maps drive-time estimates from your starting point to the ramp.</li>
+<li><strong>Mapbox Directions</strong> (Android) — drive-time estimates from your starting point to the ramp.</li>
+<li><strong>Your phone's address lookup</strong> — if you type a starting address instead of using your location, the phone's built-in geocoder turns it into a map point (Apple on iPhone; on most Android phones this is provided by Google).</li>
+<li><strong>Cast Logic lake server</strong> (castlogic-lakes.flightgenie.workers.dev) — the list of downloadable lakes and the depth map of a lake you open. The request names only the lake; it contains no information about you.</li>
 <li><strong>National Weather Service</strong> (api.weather.gov) — forecasts and recent observations.</li>
 <li><strong>NOAA Regional Climate Centers</strong> (RCC-ACIS) — recent daily air temperatures used to estimate water temperature.</li>
 <li><strong>U.S. Geological Survey</strong> (waterservices.usgs.gov) — today's lake level for ramps. The request names only the lake's USGS gauge number.</li>
 <li><strong>NOAA / U.S. National Ice Center</strong> (mapservices.weather.noaa.gov, the IMS snow and ice map) — in ice season only, whether satellites see ice on the lake. The request contains a few points on the lake, never your own location.</li>
 </ul>
-<p>These services handle requests under their own privacy policies. None of them receives your name, your catch log or your spots as records. Lake depth maps, ramps, regulations and license information are built into the app and do not require a request.</p>
+<p>These services handle requests under their own privacy policies. None of them receives your name, your catch log or your spots as records. Regulations and license information are built into the app. Some lake depth maps are built in; others download from the Cast Logic lake server the first time you open that lake and are then kept on your phone.</p>
 
 <h2>Links to state agencies</h2>
 <p>"Buy license", regulation and ice-safety links open the state wildlife agency's own website or app. Cast Logic does not sell licenses and does not see anything you enter there; that agency's privacy policy applies.</p>
 
 <h2>Notifications</h2>
-<p>If you turn on the overdue alert in a float plan, Cast Logic schedules a notification on your phone for your return time. If you start a free trial and allow notifications, it schedules one reminder before the trial ends. These are local notifications created on your phone; nothing is sent to a server, and we do not use push notifications.</p>
+<p>If you turn on the overdue alert in a float plan, Cast Logic schedules a notification on your phone for your return time. During a trip you start it can also remind you when to leave and when to head in. On iPhone, if you start a free trial and allow notifications, it schedules one reminder before the trial ends. These are local notifications created on your phone; nothing is sent to a server, and we do not use push notifications.</p>
 
 <h2>Purchases</h2>
-<p>Cast Logic Pro is sold through Apple's App Store. Apple handles payment; we never see your name, payment details or Apple ID. The app checks with Apple whether Pro is active on your phone.</p>
+<p>Cast Logic Pro is sold through Apple's App Store on iPhone and Google Play on Android. Apple or Google handles payment; we never see your name, payment details, Apple ID or Google account. The app checks with Apple or Google Play whether Pro is active on your phone.</p>
 
 <h2>Analytics and advertising</h2>
 <p>Cast Logic contains no analytics or advertising SDKs, shows no ads, does not ask to track you and does not collect your phone's advertising identifier. We never sell your data.</p>
